@@ -1959,15 +1959,6 @@
 
 
 
-
-
-
- {
-      "id": "com.idj.bundled.hongguo",
-      "manifest": "https://xduo.bbroot.com/idj/hongguo-manifest.json",
-      "name": "红果短剧",
-      "version": "1.1.4"
-    },
     {
       "id": "com.iduanju.huangguo",
       "name": "黄果短剧",

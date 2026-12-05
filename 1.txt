@@ -2260,7 +2260,7 @@
     },
    {
       "name": "A",
-      "url": "https://gh-proxy.org/https://github.com/ge6bu6/1/blob/main/A.txt"
+      "url": "https://live.hacks.tools/tv/iptv4.m3u"
     },
    {
       "name": "B",

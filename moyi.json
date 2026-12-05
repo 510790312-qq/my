@@ -2115,8 +2115,8 @@
       "adult": true,
       "version": "1.0.1",
       "description": "短剧巴士：最新/推荐/男频/女频；详情 /duanju/{id}.html；播放页 player_aaaa 取 m3u8（流 CDN 只认中国 IP，须挂回国梯子）。"
-    }，
-{
+ },
+    {
 "id": "com.idj.ext.one",
 "name": "🔞一点播",
 "version": "1.0.0",

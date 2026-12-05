@@ -1953,7 +1953,7 @@
 "adult": true,
 "description": "一点播（one55.app 的 App 后端，品牌 ONE一个）。域名分发 api.luatiaonli.com 轮换域名池，插件走蜘蛛自带兜底域名池（池内域名互通）；分类：推荐/全部佳丽/有视频/试驾报告+城市（接口动态，最多 48 个）；详情 showvideo 为 MP4 直链，无视频条目为图文。由内置 jar 蜘蛛 One（one.jar）改写。与订阅里 com.idj.bundled.one（ONE一个影片库，/v2.5/bootstrap+discovery+video_download 协议）是不同站不同协议，不重复。",
 "manifest": "ext_one/ext_one.idjplugin"
-}
+},
 
 
 
@@ -2129,26 +2129,6 @@
       "version": "1.0.1",
       "description": "短剧巴士：最新/推荐/男频/女频；详情 /duanju/{id}.html；播放页 player_aaaa 取 m3u8（流 CDN 只认中国 IP，须挂回国梯子）。"
     }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ],
 "cms": []
 }

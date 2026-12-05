@@ -1973,15 +1973,6 @@
   "description": "57短剧：合集 /dramas/{数字}/，单集 /events/{数字}/。"
 },
 {
-  "id": "com.idj.bundled.91duanju",
-  "name": "91短剧",
-  "manifest": "91duanju-manifest.json",
-  "type": "video",
-  "adult": true,
-  "version": "1.0.10",
-  "description": "91短剧：详情 /{分类}/{数字ID}-{拼音slug}/，集数 详情URL+{集数}/。"
-},
-{
   "id": "com.idj.bundled.shenye",
   "name": "深夜短剧",
   "manifest": "shenye-manifest.json",
@@ -2078,16 +2069,7 @@
   "type": "video",
   "adult": true,
   "version": "1.0.3",
-  "description": "夜社短剧（yesheai.com）。成人短剧 / 国产短剧 / 海外短剧 / 动漫 / AI漫剧 / 电影 / 网剧 / 综艺，分类浏览带翻页、关键词搜索、详情选集、HLS 播放。播放清单由插件自己整理成绝对地址，自建片源与采集片源都能直接播。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。"
-},
-{
-  "id": "com.idj.bundled.huangguaduanju",
-  "name": "黄瓜短剧",
-  "manifest": "huangguaduanju-manifest.json",
-  "type": "video",
-  "adult": true,
-  "version": "1.0.5",
-  "description": "黄瓜短剧：黄果平台 AI 短剧；接口 POST /api/v1/home、/api/v1/channels/{频道}?page={n}、/api/v1/search、/api/v1/dramas/{slug}、/api/v1/dramas/{slug}/episodes/{n}（AES-128-CBC 加密请求/响应，MD5(SHA256) 签名）；播放取 media.source_url 的 m3u8（hls.ohjzmm.cn，分片/key 在 tx.doudou520.online、ts.zhixunkeji.xyz、mts.hhjd.mobi 三家轮换，无 Referer 门禁，带 auth_key 时间戳；streams 带播放页 Referer，照 51 同款做法）。"
+  "description": "夜社短剧（yesheai.com）。成人短剧 / 国产短剧 / 海外短剧 / 动漫 / AI漫剧 / 电影 / 网剧 / 综艺，分类浏览带翻页、关键词搜索、详情选集、HLS 播放。播放清单由插件自己整理成绝对地址，自建片源与采集片源都能直接播。
 },
 {
   "id": "com.idj.ext.chaoduan",
